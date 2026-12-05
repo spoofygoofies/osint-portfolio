@@ -29,7 +29,6 @@ Out of scope: who wrote the text, and whether Macron and Burnham spoke on 16 Oct
 - **Provenance.** Medium blocks automated readers, so the post was read through the account's public RSS feed (`medium.com/feed/@wellwisher81`). The feed gives the publication time and the list of posts. The two page images were downloaded from Medium's image server and hashed (`data/hashes.csv`). The post itself was archived on the Wayback Machine.
 - **Spread.** Media reports were read in English and Russian, and archived where the Wayback Machine could save them (`data/archive_links.csv`). TASS and M24 could not be saved.
 - **Collection** was passive only: no accounts were contacted, and nothing was posted to the sites involved.
-- An AI assistant (Claude) was used for searching, language checks, image annotation and drafting. The findings were checked before publication.
 
 ## 4. The Japanese text
 

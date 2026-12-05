@@ -45,8 +45,6 @@ Out of scope: who carried out the attack and with what.
 | Sanctions | OpenSanctions |
 | Bearings, distances, view-angle check | Python (haversine, pinhole camera model) |
 
-An AI assistant (Claude) was used for scripting and calculations; collection, geolocation decisions and conclusions are the author's.
-
 ## 4. The facility
 
 - **Site:** oil-loading terminal at 1-ya Lugovaya St. 50, Zarechnaya microdistrict, left bank of the Don, Rostov-on-Don, next to the Western approach road (A-135).
